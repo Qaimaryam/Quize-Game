@@ -1,0 +1,77 @@
+Player: qaima
+Date: Wed Dec 10 10:22:46 2025
+Correct: 10
+Wrong: 0
+Final Score: 73
+-----------------------------
+
+Player: Qaima
+Date: Wed Dec 10 10:24:12 2025
+Correct: 10
+Wrong: 0
+Final Score: 49
+-----------------------------
+
+Player: sdfg
+Date: Wed Dec 10 10:28:50 2025
+Correct: 10
+Wrong: 0
+Final Score: 70
+-----------------------------
+
+Player: wert
+Date: Wed Dec 10 10:36:26 2025
+Correct: 9
+Wrong: 1
+Final Score: 112
+-----------------------------
+
+Player: wer
+Date: Wed Dec 10 10:39:08 2025
+Correct: 3
+Wrong: 7
+Final Score: 44
+-----------------------------
+
+Player: rg
+Date: Wed Dec 10 10:41:18 2025
+Correct: 3
+Wrong: 7
+Final Score: 65
+-----------------------------
+
+Player: qaima
+Date: Wed Dec 10 12:03:43 2025
+Correct: 2
+Wrong: 8
+Final Score: 60
+-----------------------------
+
+Player: 
+Date: Wed Dec 10 15:58:04 2025
+Correct: 1
+Wrong: 0
+Final Score: 2
+-----------------------------
+
+Player: Qaima
+Date: Wed Dec 10 21:03:02 2025
+Correct: 7
+Wrong: 3
+Final Score: 86
+-----------------------------
+
+Player: gg
+Date: Wed Dec 10 22:01:37 2025
+Correct: 10
+Wrong: 0
+Final Score: 18
+-----------------------------
+
+Player: Player
+Date: Thu Dec 11 00:01:21 2025
+Correct: 1
+Wrong: 9
+Final Score: 28
+-----------------------------
+

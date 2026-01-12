@@ -1,0 +1,180 @@
+What comes next in the sequence? 2, 4, 8, 16, ?
+20
+24
+32
+30
+C 1
+If CAT = 3 + 1 + 20, what is the value?
+24
+27
+30
+21
+A 1
+Find the odd one out.
+Apple
+Banana
+Carrot
+Mango
+C 1
+Which number is largest?
+45
+54
+35
+44
+B 1
+If A=1, Z=26, what is the value of B?
+1
+2
+3
+4
+B 1
+What is 15% of 200?
+30
+25
+20
+35
+A 1
+Which shape has 3 sides?
+Square
+Triangle
+Rectangle
+Circle
+B 1
+A clock shows 3:00. What is the angle between the hands?
+60°
+90°
+45°
+120°
+B 1
+Which number completes the pattern? 5, 10, 20, 40, ?
+60
+70
+80
+100
+C 1
+Which is heavier?
+1 kg iron
+1 kg cotton
+Both equal
+Depends on quantity
+C 1
+What comes next in the sequence? 1, 1, 2, 3, 5, ?
+8
+7
+9
+6
+A 2
+If DOG = 4 + 15 + 7, what is the value?
+24
+26
+27
+28
+B 2
+Find the odd one out.
+Circle
+Square
+Triangle
+Rectangle
+A 2
+Which number is smallest?
+12
+9
+15
+11
+B 2
+If M=13, N=14, what is the value of O?
+14
+15
+16
+17
+C 2
+What is 20% of 150?
+25
+30
+20
+35
+B 2
+Which shape has 4 equal sides?
+Rectangle
+Square
+Triangle
+Circle
+B 2
+A clock shows 6:00. What is the angle between the hands?
+90°
+180°
+120°
+150°
+B 2
+Which number completes the pattern? 2, 6, 12, 20, ?
+30
+28
+36
+40
+B 2
+Which is lighter?
+1 kg iron
+1 kg cotton
+Both equal
+Depends on quantity
+C 2
+If 7+5=12, 8+4=?, 10+2=?, what is the sum?
+12
+13
+14
+15
+A 3
+Which number comes next? 3, 6, 9, 12, ?
+15
+18
+20
+16
+A 3
+What is the missing number in the sequence? 2, 5, 10, 17, ?
+26
+27
+28
+25
+B 3
+If PEN = 16 + 5 + 14, what is the value?
+35
+36
+37
+38
+C 3
+Which shape has no corners?
+Circle
+Triangle
+Square
+Rectangle
+A 3
+Which number is divisible by 3?
+14
+21
+25
+31
+B 3
+What is the next prime number after 17?
+18
+19
+20
+21
+B 3
+Which pattern comes next? ▲ ▼ ▲ ▼ ?
+▲
+▼
+◆
+○
+B 3
+If 5x2=10, 6x3=?, 7x2=?
+18
+20
+14
+16
+A 3
+Which number is the odd one out? 2, 4, 6, 9, 8
+2
+4
+6
+9
+D 3

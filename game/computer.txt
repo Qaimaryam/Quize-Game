@@ -1,0 +1,180 @@
+What does CPU stand for?
+Central Process Unit
+Central Processing Unit
+Computer Personal Unit
+Computer Programming Utility
+B 1
+Which one is an output device?
+Keyboard
+Mouse
+Monitor
+Scanner
+C 1
+What is the brain of the computer?
+RAM
+CPU
+Hard Drive
+Mouse
+B 1
+Which language is used to create webpages?
+HTML
+C++
+Python
+Java
+A 1
+Which device stores data permanently?
+RAM
+ROM
+Hard Disk
+Cache
+C 1
+What does USB stand for?
+Universal Service Bus
+Universal Serial Bus
+United Serial Box
+Universal System Base
+B 1
+Which key is used to delete text?
+Shift
+Ctrl
+Backspace
+Alt
+C 1
+Which memory is volatile?
+Hard Disk
+ROM
+RAM
+DVD
+C 1
+Which part of the computer is used for typing?
+Monitor
+CPU
+Keyboard
+Mouse
+C 1
+What is the full form of GUI?
+Graphical User Interaction
+Graphical User Interface
+General User Input
+Global User Interface
+B 1
+Which device is used to connect a computer to the internet?
+Keyboard
+Router
+Printer
+Monitor
+B 2
+What does RAM stand for?
+Random Access Memory
+Read Access Memory
+Rapid Action Machine
+Readable Active Module
+A 2
+Which of the following is an operating system?
+Microsoft Word
+Google Chrome
+Windows
+Intel
+C 2
+What type of software is Microsoft Word?
+System Software
+Application Software
+Utility Software
+Malware
+B 2
+Which one is a portable storage device?
+Monitor
+CD-ROM
+USB Flash Drive
+RAM
+C 2
+What does WWW stand for?
+World Wide Web
+Wide World Web
+Web World Window
+Wide Web World
+A 2
+Which component displays images and videos?
+Mouse
+Keyboard
+Monitor
+Speaker
+C 2
+What is used to listen to sound on a computer?
+Scanner
+Headphones
+Keyboard
+USB
+B 2
+Which file extension is used for an image?
+.exe
+.jpg
+.mp3
+.txt
+B 2
+What is the full form of LAN?
+Local Area Network
+Large Access Node
+Light Area Net
+Logical Application Network
+A 2
+Which type of memory is non-volatile?
+ROM
+RAM
+Cache
+Registers
+A 3
+What does BIOS stand for?
+Basic Input Output System
+Binary Input Output System
+Basic Interface Output System
+Binary Interface Operating System
+A 3
+Which of the following is not an input device?
+Keyboard
+Mouse
+Printer
+Scanner
+C 3
+What is the main function of the ALU?
+Store data
+Perform calculations
+Control peripherals
+Manage memory
+B 3
+Which device converts digital signals to analog signals?
+Router
+Modem
+Switch
+Hub
+B 3
+Which protocol is used to transfer web pages?
+HTTP
+FTP
+SMTP
+IMAP
+A 3
+What is the primary purpose of an operating system?
+Run applications
+Compile code
+Store files
+Provide networking
+A 3
+Which type of software can harm your computer?
+Utility software
+Malware
+Application software
+System software
+B 3
+Which of these is a programming language?
+HTML
+Python
+Windows
+USB
+B 3
+What is the function of DNS in networking?
+Translate domain names to IP addresses
+Store files
+Send emails
+Manage hardware
+A 3
